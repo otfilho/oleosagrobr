@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teste na Roça: apostila digital de testes na propriedade</title>
+<meta name="description" content="Apostila digital em PDF que ensina o produtor rural a testar um produto em área pequena, comparar com uma testemunha e ver se funcionou.">
+<meta name="theme-color" content="#1d4f2c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Teste na Roça">
+<meta property="og:description" content="Teste pequeno antes de arriscar a lavoura inteira. Apostila digital em PDF.">
+<!-- Ao publicar, troque pelo endereço completo da imagem (https://...), exigido pelas redes sociais. -->
+<meta property="og:image" content="img/compartilhar.jpg">
+<link rel="preload" href="fontes/bitter.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Preço, link de checkout e garantia ficam só em config.js -->
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo faixa">
+  <div class="miolo topo-grade">
+    <div class="topo-texto">
+      <p class="marca">Teste na Roça</p>
+      <h1>Teste pequeno antes de arriscar a lavoura inteira</h1>
+      <p class="chamada">Apostila digital que ensina, passo a passo, a testar um produto na sua propriedade, comparar com uma área sem aplicação e ver se funcionou nas suas condições.</p>
+      <a class="botao" href="#oferta">Quero a apostila<span data-preco-botao></span></a>
+      <p class="nota">Material digital em PDF. Nenhum livro é enviado pelo correio.</p>
+    </div>
+    <picture class="topo-imagem">
+      <source media="(max-width:600px)" srcset="img/mockup-tablet-celular.webp" width="1000" height="878">
+      <img src="img/mockup-tablet.webp" width="1600" height="861" alt="Capa da apostila Teste na Roça em um tablet, com outras páginas ao redor" fetchpriority="high">
+    </picture>
+  </div>
+</header>
+
+<main>
+
+<section class="faixa prova" aria-labelledby="t-prova">
+  <div class="miolo">
+    <h2 id="t-prova">Você aplicou e a planta melhorou. Foi o produto?</h2>
+    <p class="intro">Veja o que muda quando existe uma área sem aplicação do lado. Escolha uma situação:</p>
+    <div class="situacoes" role="group" aria-label="Situações do exemplo">
+      <button type="button" data-caso="so" aria-pressed="true">Sem comparação</button>
+      <button type="button" data-caso="igual" aria-pressed="false">A testemunha ficou igual</button>
+      <button type="button" data-caso="pior" aria-pressed="false">A testemunha ficou pior</button>
+    </div>
+    <div class="talhao">
+      <figure class="parcela tratada">
+        <div class="canteiro" id="tratada"></div>
+        <figcaption><b>Área tratada</b> <span>5 de 20 plantas com o problema</span></figcaption>
+      </figure>
+      <figure class="parcela testemunha">
+        <div class="canteiro" id="testemunha"></div>
+        <figcaption><b>Testemunha</b> <span id="conta">não foi marcada</span></figcaption>
+      </figure>
+      <p class="leitura" id="leitura" aria-live="polite"><b>Não dá para saber.</b> Pode ter sido o produto, o clima, a variedade ou a época do ano. Falta uma área igual, sem aplicação, para comparar.</p>
+    </div>
+    <p class="miudo">Exemplo inventado para explicar o método. Não é resultado de nenhum produto.</p>
+
+    <div class="base">
+      <h3>O método tem base em publicações da Embrapa</h3>
+      <p>Comparar com um tratamento controle, repetir pelo menos duas vezes e sortear a posição das parcelas são orientações descritas em <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151361/1/Indicacoes-metodologicas-2022.pdf" rel="noopener" target="_blank">Pires, Resende e Brandão (Embrapa Trigo, 2022)</a>, sobre testes feitos dentro da propriedade. A apostila traduz esses princípios para a rotina de quem produz e traz a lista completa de fontes no final.</p>
+      <p class="miudo">A Embrapa não participou da apostila e não a recomenda nem a avaliou.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faixa dores" aria-labelledby="t-dores">
+  <div class="miolo duas">
+    <img src="img/caderno.webp" width="1100" height="734" loading="lazy" alt="Produtor desenha no caderno o mapa das parcelas de um teste">
+    <div>
+      <h2 id="t-dores">Se isso já aconteceu com você</h2>
+      <ul class="linhas">
+        <li>Comprou porque funcionou no vizinho, e na sua terra não foi igual.</li>
+        <li>Aplicou em tudo de uma vez e ficou sem nenhuma área para comparar.</li>
+        <li>Viu a folha queimar ou manchar quando o produto já estava na lavoura toda.</li>
+        <li>Semanas depois, não lembrava mais a data, o clima nem o volume que usou.</li>
+      </ul>
+      <p>Clima, solo, variedade e manejo mudam o resultado. Um teste pequeno e bem marcado mostra o que acontece na sua área.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faixa metodo" aria-labelledby="t-metodo">
+  <div class="miolo">
+    <h2 id="t-metodo">A jornada de um teste, do começo ao fim</h2>
+    <p class="intro">A apostila organiza tudo em cinco etapas. Você segue na ordem e chega ao final com fichas, fotos e uma comparação feita.</p>
+    <ol class="etapas">
+      <li><b>Planejar</b><span>Escrever a pergunta do teste, escolher a área e sortear as parcelas.</span></li>
+      <li><b>Avaliação zero</b><span>Contar tudo antes de aplicar, para saber de onde cada parcela partiu.</span></li>
+      <li><b>Aplicar</b><span>Tratar só as parcelas certas, sempre do mesmo jeito.</span></li>
+      <li><b>Avaliar</b><span>Olhar todas as parcelas no mesmo dia, com ficha e foto.</span></li>
+      <li><b>Ler e decidir</b><span>Comparar com a testemunha e escolher o próximo passo.</span></li>
+    </ol>
+
+    <h3 class="sub">Quatro testes, cada um para uma dúvida</h3>
+    <div class="testes">
+      <article>
+        <img src="img/teste-1.webp" width="900" height="509" loading="lazy" alt="Duas parcelas marcadas com estacas e fitas, separadas por um corredor">
+        <h4>Lado a lado</h4>
+        <p>Tratar faz diferença ou não? É o primeiro teste de quem está começando.</p>
+      </article>
+      <article>
+        <img src="img/teste-2.webp" width="900" height="509" loading="lazy" alt="Canteiros de alface marcados com fitas de cores diferentes">
+        <h4>Concentrações diferentes</h4>
+        <p>A quantidade muda o controle do problema? E o risco de dano à planta?</p>
+      </article>
+      <article>
+        <img src="img/teste-3.webp" width="900" height="509" loading="lazy" alt="Produtor com luvas e óculos aplica com pulverizador costal">
+        <h4>Momento de aplicação</h4>
+        <p>É melhor aplicar antes, no primeiro sinal ou com o problema instalado?</p>
+      </article>
+      <article>
+        <img src="img/teste-4.webp" width="900" height="509" loading="lazy" alt="Quatro caixas de frutas etiquetadas em um galpão">
+        <h4>Pós-colheita em caixas</h4>
+        <p>O tratamento muda as podridões e a durabilidade dos frutos colhidos?</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="faixa quem" aria-labelledby="t-quem">
+  <div class="miolo duas inversa">
+    <div>
+      <h2 id="t-quem">Para quem a apostila foi feita</h2>
+      <ul class="linhas">
+        <li><b>Quem produz frutas e hortaliças</b> em área pequena ou média.</li>
+        <li><b>Quem está começando com bioinsumos</b> e quer ver o efeito antes de ampliar.</li>
+        <li><b>Quem recebe oferta de produto novo</b> e prefere comprovar na própria terra.</li>
+        <li><b>Técnicos e estudantes</b> que precisam de um roteiro simples e de fichas para o campo.</li>
+      </ul>
+      <p class="nao"><b>Não é para você</b> se procura dose ou receita pronta, se precisa de ensaio para registrar produto ou se quer testar em faixas com máquina em grandes talhões.</p>
+    </div>
+    <img src="img/agronomo.webp" width="1100" height="734" loading="lazy" alt="Produtor e agrônoma conversam sobre o mapa do teste na lavoura">
+  </div>
+</section>
+
+<section class="faixa porque" aria-labelledby="t-porque">
+  <div class="miolo">
+    <h2 id="t-porque">Três jeitos de decidir se um produto presta</h2>
+    <div class="jeitos">
+      <div>
+        <h3>Ir pela conversa</h3>
+        <p>O vendedor garante e o vizinho confirma. Só que a terra, o clima e o manejo deles não são os seus.</p>
+      </div>
+      <div>
+        <h3>Aplicar em tudo</h3>
+        <p>Se der certo, você não sabe o motivo. Se der errado, o dano está na lavoura inteira.</p>
+      </div>
+      <div class="escolhido">
+        <h3>Testar com testemunha</h3>
+        <p>Área pequena, comparação lado a lado e anotação no dia. Se houver dano, ele fica restrito às parcelas do teste.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa depois" aria-labelledby="t-depois">
+  <div class="miolo">
+    <h2 id="t-depois">Depois de estudar a apostila, você vai saber</h2>
+    <ul class="saber">
+      <li>Dividir e sortear parcelas para a comparação ser justa.</li>
+      <li>Aplicar sem deixar a calda atingir a testemunha.</li>
+      <li>Contar plantas ou frutos com o problema e calcular a incidência.</li>
+      <li>Fotografar cada parcela de um jeito que permita comparar depois.</li>
+      <li>Separar uma diferença clara de uma que pode ter sido sorte.</li>
+      <li>Chegar no agrônomo com ficha, foto e número na mão.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="faixa recebe" aria-labelledby="t-recebe">
+  <div class="miolo">
+    <h2 id="t-recebe">O que você recebe</h2>
+    <p class="intro">Material digital em PDF. Leia no celular, tablet ou computador, ou imprima as fichas.</p>
+    <div class="recebe-grade">
+      <picture>
+        <source media="(max-width:600px)" srcset="img/mockup-livro-celular.webp" width="1000" height="872">
+        <img src="img/mockup-livro.webp" width="1600" height="856" loading="lazy" alt="Ilustração da apostila Teste na Roça com várias páginas internas em leque">
+      </picture>
+      <dl>
+        <div><dt>4 testes passo a passo</dt><dd>Da marcação da área ao fechamento, com os erros comuns de cada um.</dd></div>
+        <div><dt>3 fichas para imprimir</dt><dd>Dados do teste, avaliação das parcelas e pós-colheita, todas com exemplo preenchido.</dd></div>
+        <div><dt>4 checklists</dt><dd>Antes de aplicar, no dia da aplicação, em cada avaliação e no fechamento.</dd></div>
+        <div><dt>Um exemplo calculado</dt><dd>Dos números da ficha até a decisão, conta por conta.</dd></div>
+        <div><dt>Lista do kit de campo</dt><dd>Materiais simples, que a maioria das propriedades já tem ou compra por pouco.</dd></div>
+        <div><dt>13 erros e um glossário</dt><dd>O que mais estraga um teste, como evitar e o que cada termo quer dizer.</dd></div>
+      </dl>
+    </div>
+    <p class="miudo">O livro da imagem é ilustrativo. O produto é um arquivo digital, com infográficos e fotos.</p>
+  </div>
+</section>
+
+<section class="faixa oferta" id="oferta" aria-labelledby="t-oferta">
+  <div class="miolo oferta-caixa">
+    <h2 id="t-oferta">Comece pelo próximo produto que você ia aplicar em tudo</h2>
+    <div class="etiqueta">
+      <p class="produto">Apostila Teste na Roça</p>
+      <p class="preco" data-preco hidden></p>
+      <p data-preco-legenda hidden>Pagamento único</p>
+      <a class="botao" data-comprar aria-disabled="true" role="link">Compra ainda não disponível</a>
+      <p class="aviso" data-aviso>As vendas ainda não foram abertas nesta página.</p>
+      <ul>
+        <li>Arquivo digital em PDF</li>
+        <li>Acesso depois da confirmação do pagamento</li>
+        <li>Nada é enviado pelo correio</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="faixa assina" aria-labelledby="t-assina">
+  <div class="miolo estreito">
+    <h2 id="t-assina">Quem assina: OJEC Digital Publisher</h2>
+    <p>Publicações com fontes sérias. Publicações próprias e de experts do agronegócio e de outros segmentos.</p>
+    <p>Na apostila, isso significa referências no final, com publicações da Embrapa e a legislação federal, e exemplos inventados sempre identificados como inventados.</p>
+  </div>
+</section>
+
+<section class="faixa duvidas" aria-labelledby="t-duvidas">
+  <div class="miolo estreito">
+    <h2 id="t-duvidas">Dúvidas comuns</h2>
+    <details><summary>É um livro físico?</summary><p>Não. É um arquivo PDF para ler no celular, tablet ou computador. Se quiser levar para o campo, imprima só as fichas.</p></details>
+    <details><summary>Serve para a minha cultura?</summary><p>O método de comparar, repetir e anotar vale para culturas diferentes. Os exemplos são mais próximos de frutas e hortaliças. O tamanho da parcela e as datas de avaliação você define com o agrônomo.</p></details>
+    <details><summary>A apostila diz qual produto usar e em que dose?</summary><p>Não. Ela não traz dose, receita nem protocolo de aplicação. Produto, concentração e momento são definidos com um engenheiro agrônomo. A apostila mostra como comprovar o resultado.</p></details>
+    <details><summary>Posso testar defensivo agrícola?</summary><p>Só produto registrado e dentro da bula, mesmo em área pequena. Vale para a cultura, o alvo, a dose e o modo de uso. A apostila explica esse cuidado e cita a <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14785.htm" target="_blank" rel="noopener">Lei nº 14.785/2023</a>. Bioinsumo vendido no comércio, em regra, também precisa de registro (<a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Lei/L15070.htm" target="_blank" rel="noopener">Lei nº 15.070/2024</a>).</p></details>
+    <details><summary>Nunca fiz um teste. Vou conseguir?</summary><p>A apostila começa do zero, explica os termos e traz fichas preenchidas para você ver como fica. O Teste 1, lado a lado, é o indicado para começar.</p></details>
+    <details><summary>Ela calcula se o produto compensa no bolso?</summary><p>Não. Ela responde se o tratamento funcionou na sua área. A análise financeira é um passo seguinte, e a apostila lembra você de fazer essa conta antes de ampliar.</p></details>
+    <details><summary>O resultado é garantido?</summary><p>Não. Um teste pequeno dá um indício para a sua área, naquela safra e naquelas condições. Repetir em outra época ou área dá mais segurança.</p></details>
+  </div>
+</section>
+
+<section class="faixa final" aria-labelledby="t-final">
+  <div class="miolo estreito">
+    <h2 id="t-final" data-garantia-titulo>Você tem 7 dias para desistir da compra</h2>
+    <p data-garantia-texto>O art. 49 do Código de Defesa do Consumidor prevê prazo de 7 dias para desistir de compras feitas fora do estabelecimento comercial, como pela internet.</p>
+    <p class="fecho">Na próxima aplicação, deixe uma parte sem tratar e compare.</p>
+    <a class="botao" href="#oferta">Quero a apostila<span data-preco-botao></span></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="faixa rodape">
+  <div class="miolo">
+    <p><b>Teste na Roça</b>, de OJEC Digital Publisher.</p>
+    <p>Material educativo e experimental. Não traz dose, receita nem protocolo de aplicação, não garante resultado e não substitui a orientação de um engenheiro agrônomo nem a legislação aplicável.</p>
+    <h2>Fontes citadas nesta página</h2>
+    <ul>
+      <li>PIRES, J. L. F.; RESENDE, A. V. de; BRANDÃO, Z. N. Indicações metodológicas para a realização de ensaios on-farm no âmbito da Agricultura de Precisão. In: Experimentação on-farm na agricultura de precisão. Passo Fundo: Embrapa Trigo, 2022. p. 130-154. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151361/1/Indicacoes-metodologicas-2022.pdf" target="_blank" rel="noopener">Ler o texto</a></li>
+      <li>BRASIL. <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14785.htm" target="_blank" rel="noopener">Lei nº 14.785/2023</a> e <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Lei/L15070.htm" target="_blank" rel="noopener">Lei nº 15.070/2024</a>.</li>
+      <li>BRASIL. Lei nº 8.078/1990, art. 49. <a href="https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/direito-ao-arrependimento-de-compra" target="_blank" rel="noopener">Explicação do TJDFT</a></li>
+    </ul>
+    <p>Imagens ilustrativas.</p>
+  </div>
+</footer>
+
+<div class="barra" id="barra" hidden><a class="botao" href="#oferta">Quero a apostila<span data-preco-botao></span></a></div>
+
+<script src="config.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>
