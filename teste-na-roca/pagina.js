@@ -54,9 +54,9 @@
   };
   var igual = [1, 8, 10, 14, 17], pior = [0, 1, 3, 5, 7, 8, 10, 12, 13, 16, 18, 19];
   var casos = {
-    so: { conta: "não foi marcada", lista: [], titulo: "Não dá para saber.", texto: "Pode ter sido o produto, o clima, a variedade ou a época do ano. Falta uma área igual, sem aplicação, para comparar." },
-    igual: { conta: "5 de 20 plantas com o problema", lista: igual, titulo: "O produto não mostrou diferença.", texto: "Quem não recebeu nada ficou do mesmo jeito. Sem a testemunha, você poderia comprar de novo achando que funcionou." },
-    pior: { conta: "12 de 20 plantas com o problema", lista: pior, titulo: "É um bom indício.", texto: "A área sem aplicação ficou pior. Falta conferir se a diferença se repete nas outras parcelas e se a planta não sofreu dano." }
+    so: { conta: "não foi marcada", lista: [], titulo: "Não dá para saber.", texto: "Pode ter sido o produto. Pode ter sido o clima ou a época do ano. Você compraria de novo?" },
+    igual: { conta: "5 de 20 plantas com o problema", lista: igual, titulo: "Ficou tudo igual.", texto: "O produto não funcionou ou o teste foi mal montado? A resposta muda o que você faz na próxima safra." },
+    pior: { conta: "12 de 20 plantas com o problema", lista: pior, titulo: "A diferença apareceu.", texto: "Mas é efeito do produto ou sorte? A apostila mostra o que conferir antes de confiar nesse número." }
   };
   var mostrar = function (nome) {
     var c = casos[nome];
